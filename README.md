@@ -52,8 +52,6 @@ The Power BI dashboard provides interactive insights such as:
 * Monthly trends
 * Revenue loss due to churn
 
-📌 Dashboard Preview:
-![Dashboard](images/dashboard.png)
 
 ---
 
